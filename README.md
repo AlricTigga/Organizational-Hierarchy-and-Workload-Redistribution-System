@@ -1,2 +1,4 @@
 # Organizational-Hierarchy-and-Workload-Redistribution-System
 The Organizational Hierarchy and Workload Redistribution System is a tree-based management program that tracks employee reporting structures, detects workload overloads, prevents circular reporting during employee transfers, and redistributes tasks based on employee capacity for efficient workload management.
+
+The program models the organization as a general (N-ary) tree of Employee nodes indexed by a dictionary/hash map for fast lookup. On startup, the system builds the organizational tree and presents a menu-driven workflow where the user can query reporting chains, audit department workloads, transfer employees safely, or trigger workload redistribution. After each operation, the system prints the relevant report and loops back to the menu until the user exits.
